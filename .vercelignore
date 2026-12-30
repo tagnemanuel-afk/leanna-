@@ -4,3 +4,4 @@ node_modules
 /.claude
 /AGENTS.md
 *.tsbuildinfo
+/qr-code

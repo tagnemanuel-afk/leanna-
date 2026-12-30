@@ -2,6 +2,8 @@
 
 Un scrapbook interactif pour son anniversaire, le 17 janvier.
 
+En ligne : https://leanna-memory-book.vercel.app (QR code dans `qr-code/`)
+
 ## Lancer le site
 
 ```powershell
