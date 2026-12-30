@@ -1,0 +1,11 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+.env*
+.claude
+AGENTS.md
+
+# Original photos and videos stay on this computer; the site uses public/
+/images
